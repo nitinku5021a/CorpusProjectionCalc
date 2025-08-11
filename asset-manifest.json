@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/CorpusProjectionCalc/static/css/main.e6c13ad2.css",
+    "main.js": "/CorpusProjectionCalc/static/js/main.f8355207.js",
+    "static/js/453.e3afaa81.chunk.js": "/CorpusProjectionCalc/static/js/453.e3afaa81.chunk.js",
+    "index.html": "/CorpusProjectionCalc/index.html",
+    "main.e6c13ad2.css.map": "/CorpusProjectionCalc/static/css/main.e6c13ad2.css.map",
+    "main.f8355207.js.map": "/CorpusProjectionCalc/static/js/main.f8355207.js.map",
+    "453.e3afaa81.chunk.js.map": "/CorpusProjectionCalc/static/js/453.e3afaa81.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.f8355207.js"
+  ]
+}
